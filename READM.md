@@ -4,23 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Senior Mobile Developer
 -----------------------
 
-Results-orientedAndroid Developerand TeamLeadwith 8+
-
-years of experience in building scalable, high-performance
-
-mobile applications using Kotlin, Java, and React Native.
-
-Currently leading Android development at Plotch.ai with a
-
-specialization in agentic interface design and development-
-
-. Skilled in clean architecture, MVVM, Jetpack Compose,
-
-and cross-platform development. Passionate about delivering
-
-seamless user experiences, mentoring teams, and leveraging
-
-agile methodologies and CI/CD practices to ensure rapid and
+Results-orientedAndroid Developerand TeamLeadwith 8+ years of experience in building scalable, high-performance mobile applications using Kotlin, Java, and React Native.Currently leading Android development at Plotch.ai with a specialization in agentic interface design and development-skilled in clean architecture, MVVM, Jetpack Compose,and cross-platform development. Passionate about delivering seamless user experiences, mentoring teams, and leveraging agile methodologies and CI/CD practices to ensure rapid and
 
 reliable releases.
 
